@@ -16,7 +16,7 @@ I hold a B.Sc. in Artificial Intelligence from Prince Muqrin University. I turn 
 
 **Data Analysis:** SQL (SQL Server) · Power BI · Excel · Python
 
-**AI / Machine Learning:** Computer Vision (YOLO) · NLP · Python
+**AI / Machine Learning:** Python · PyTorch · Computer Vision (YOLO, Vision Transformers) · NLP
 
 ---
 
@@ -24,7 +24,7 @@ I hold a B.Sc. in Artificial Intelligence from Prince Muqrin University. I turn 
 
 | Project | Description | Tools |
 |---|---|---|
-| Date Quality Classifier | AI model that sorts dates by quality from camera images. Won first place at a hackathon and became my graduation project | Python · YOLO |
+| Date Quality Classifier | AI model that sorts dates by quality from camera images. Won first place at a hackathon and became my graduation project | Python · PyTorch · Vision Transformer (DeiT) |
 | HR Analytics Dashboard | Interactive Power BI dashboard for HR data analysis | Power BI · DAX |
 | COVID-19 Data Exploration | SQL analysis of global COVID-19 data | SQL Server |
 
