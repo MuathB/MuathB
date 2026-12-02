@@ -20,15 +20,6 @@ I hold a B.Sc. in Artificial Intelligence from Prince Muqrin University. I turn 
 
 ---
 
-## 📌 Featured Projects
-
-| Project | Description | Tools |
-|---|---|---|
-| Date Quality Classifier | AI model that sorts dates by quality from camera images. Won first place at a hackathon and became my graduation project | Python · PyTorch · Vision Transformer (DeiT) |
-| HR Analytics Dashboard | Interactive Power BI dashboard for HR data analysis | Power BI · DAX |
-| COVID-19 Data Exploration | SQL analysis of global COVID-19 data | SQL Server |
-
----
 
 ## 📫 Contact
 
