@@ -8,7 +8,6 @@ I hold a B.Sc. in Artificial Intelligence from Prince Muqrin University. I turn 
 - 🤖 AI internship at **KAUST**
 - 📄 Published NLP research paper (**SmartTech 2025**)
 - 🏆 First place at a Madinah hackathon with an AI date-quality classifier
-- 📚 Currently working toward Microsoft **PL-300** (Power BI Data Analyst)
 
 ---
 
