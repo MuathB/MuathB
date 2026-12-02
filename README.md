@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Muath 👋
 
-<!--
-**MuathB/MuathB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst & AI Engineer** based in Madinah, Saudi Arabia.
 
-Here are some ideas to get you started:
+I hold a B.Sc. in Artificial Intelligence from Prince Muqrin University. I turn business data into clear reports and dashboards, and I build AI models that solve real problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📊 Several years of hands-on work in accounting, sales and purchasing data analysis for a manufacturing company with two branches
+- 🤖 AI internship at **KAUST**
+- 📄 Published NLP research paper (**SmartTech 2025**)
+- 🏆 First place at a Madinah hackathon with an AI date-quality classifier
+- 📚 Currently working toward Microsoft **PL-300** (Power BI Data Analyst)
+
+---
+
+## 🛠️ Skills
+
+**Data Analysis:** SQL (SQL Server) · Power BI · Excel · Python
+
+**AI / Machine Learning:** Computer Vision (YOLO) · NLP · Python
+
+---
+
+## 📌 Featured Projects
+
+| Project | Description | Tools |
+|---|---|---|
+| Date Quality Classifier | AI model that sorts dates by quality from camera images. Won first place at a hackathon and became my graduation project | Python · YOLO |
+| HR Analytics Dashboard | Interactive Power BI dashboard for HR data analysis | Power BI · DAX |
+| COVID-19 Data Exploration | SQL analysis of global COVID-19 data | SQL Server |
+
+---
+
+## 📫 Contact
+
+- LinkedIn: [muath-bamuqabil](https://www.linkedin.com/in/muath-bamuqabil-20b60a299)
+- Email: [Muath2b@gmail.com](mailto:Muath2b@gmail.com)
+
+🌐 Arabic (native) · English
